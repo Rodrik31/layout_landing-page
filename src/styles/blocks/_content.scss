@@ -1,0 +1,31 @@
+.main {
+  width: 100vw;
+  padding: 2em 20px 120px;
+  color: #fff;
+  background-color: #1d1d1d;
+}
+
+.article__image {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.grid__container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 20px;
+}
+
+.intro__title {
+  font-family: Poppins, Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  font-size: 32px;
+}
+
+.description {
+  font-family: Poppins, Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  font-size: 23px;
+}
